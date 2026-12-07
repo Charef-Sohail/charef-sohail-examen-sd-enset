@@ -1,0 +1,17 @@
+services:
+  axon-server:
+    image: axoniq/axonserver:latest-jdk-21
+    container_name: axon-server
+    hostname: axon-server
+    ports:
+      - "8024:8024"
+      - "8124:8124"
+    environment:
+      - AXONIQ_AXONSERVER_DEVMODE_ENABLED=true
+    volumes:
+      - axonserver-data:/axonserver/data
+      - axonserver-events:/axonserver/events
+
+volumes:
+  axonserver-data:
+  axonserver-events:
