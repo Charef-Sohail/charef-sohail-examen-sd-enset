@@ -189,7 +189,6 @@ Avant de lancer le chatbot, définir `OPENAI_API_KEY` dans l’environnement du 
 - Les contrôles RIB et solde sont des simulations locales adaptées au POC.
 - Les données de lecture sont stockées dans H2 en mémoire.
 - Les appels du chatbot vers les services métier utilisent des URL locales fixes ; le routage via une Gateway ou la découverte de services n’est pas encore configuré.
-- Le POM racine ne construit pas encore les trois services comme modules d’un même projet.
 - Aucune interface Web/mobile n’est livrée dans le dépôt.
 
 ## 9. Travaux futurs
